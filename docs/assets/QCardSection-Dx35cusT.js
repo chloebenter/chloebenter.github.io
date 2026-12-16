@@ -1,0 +1,1 @@
+import{B as e,j as t,y as n}from"./symbols-DnmNDdAS.js";import{y as r}from"./use-align-DL0VLwWU.js";var i=n({name:`QCardSection`,props:{tag:{type:String,default:`div`},horizontal:Boolean},setup(n,{slots:i}){let a=t(()=>`q-card__section q-card__section--${n.horizontal?`horiz row no-wrap`:`vert`}`);return()=>e(n.tag,{class:a.value},r(i.default))}});export{i as t};
