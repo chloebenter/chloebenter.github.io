@@ -75,7 +75,7 @@ const portfolioItems = [
         title: 'View source on Github',
         click: () => {
           window.open(
-            'https://github.com/FelixBenter/felixbenter.github.io/tree/main/src/components/slime_sim',
+            'https://github.com/chloebenter/chloebenter.github.io/tree/main/src/components/slime_sim',
             '_blank'
           );
         },
@@ -109,7 +109,7 @@ const portfolioItems = [
       {
         title: 'View source on Github',
         click: () => {
-          window.open('https://github.com/FelixBenter/FromSoftware-Blender-Importer', '_blank');
+          window.open('https://github.com/chloebenter/FromSoftware-Blender-Importer', '_blank');
         },
       },
     ],

@@ -1,9 +1,9 @@
 {
-  "name": "felix-website",
+  "name": "chloe-website",
   "version": "1.0.0",
   "description": "A Quasar Project",
-  "productName": "Felix Benter",
-  "author": "Felix Benter <felixbenter1@gmail.com>",
+  "productName": "Chloe Benter",
+  "author": "Chloe Benter <chloebenter1@gmail.com>",
   "private": true,
   "scripts": {
     "postinstall": "quasar prepare",

@@ -3,20 +3,20 @@
     <q-header :bordered="windowTop != 0.0" class="bg-white text-primary center-column">
       <q-toolbar class="q-pa-none">
         <q-toolbar-title class="text-weight-medium">
-          <router-link v-if="$route.path != '/'" to="/" class="text-primary">Felix Benter</router-link>
-          <div v-if="$route.path == '/'">Felix Benter</div>
+          <router-link v-if="$route.path != '/'" to="/" class="text-primary">Chloe Benter</router-link>
+          <div v-if="$route.path == '/'">Chloe Benter</div>
         </q-toolbar-title>
         <q-item>
           <q-item-section class="text-caption text-weight-light">
             <q-item-label>
-              <a href="mailto:felixbenter1@gmail.com" class="text-primary">felixbenter1@gmail.com</a></q-item-label
+              <a href="mailto:chloebenter1@gmail.com" class="text-primary">chloebenter1@gmail.com</a></q-item-label
             >
             <q-item-label>
-              <a href="https://www.linkedin.com/in/felix-benter-8a7157191/" class="text-primary" target="_blank"
+              <a href="https://www.linkedin.com/in/cbenter/" class="text-primary" target="_blank"
                 >LinkedIn</a
               >
               /
-              <a href="https://github.com/FelixBenter" class="text-primary" target="_blank">Github</a></q-item-label
+              <a href="https://github.com/chloebenter" class="text-primary" target="_blank">Github</a></q-item-label
             >
           </q-item-section>
         </q-item>
@@ -63,15 +63,15 @@ const windowTop = ref<Number | undefined>(0.0);
 const links = [
   {
     title: 'Email',
-    href: 'mailto:felixbenter1@gmail.com',
+    href: 'mailto:chloebenter1@gmail.com',
   },
   {
     title: 'LinkedIn',
-    href: 'https://www.linkedin.com/in/felix-benter-8a7157191/',
+    href: 'https://www.linkedin.com/in/cbenter/',
   },
   {
     title: 'Github',
-    href: 'https://github.com/FelixBenter',
+    href: 'https://github.com/chloebenter',
   },
   {
     title: 'resume',
