@@ -1,4 +1,4 @@
-# Felix's Personal Website (felix-website)
+# Chloe's Personal Website (chloe-website)
 
 A Quasar Project
 
